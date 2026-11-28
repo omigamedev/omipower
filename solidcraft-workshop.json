@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "omipower",
+  "name": "OmiPower",
+  "kind": "plugin",
+  "version": "0.51.0",
+  "licence": "MIT",
+  "min_app_version": "0.51.0",
+  "summary": "Power parts to 3D print: battery holders for AA, AAA, 9V, Li-ion and more with any number of cells and metal contacts sized to yours, motor and servo mounts, and battery trays.",
+  "category": "generators",
+  "tags": [
+    "rc",
+    "battery-holder",
+    "aa",
+    "9v",
+    "motor-mount",
+    "3d-printing"
+  ],
+  "permissions": [],
+  "files": [
+    {
+      "asset": "omipower-0.51.0.zip",
+      "role": "package"
+    }
+  ]
+}
